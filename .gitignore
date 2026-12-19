@@ -1,5 +1,4 @@
 /Ungrouped
 *.iml
 *local.properties
-config.bat
 node_modules
